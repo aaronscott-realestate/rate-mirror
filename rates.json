@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-10T06:57:33.886Z",
+  "updated": "2026-12-11T06:39:54.454Z",
   "source": "Optimal Blue Mortgage Market Indices, retrieved from FRED, Federal Reserve Bank of St. Louis",
   "today": {
     "conv": {
-      "rate": 7.237,
-      "date": "2026-12-08"
+      "rate": 7.201,
+      "date": "2026-12-09"
     },
     "fha": {
-      "rate": 7.031,
-      "date": "2026-12-08"
+      "rate": 7.041,
+      "date": "2026-12-09"
     },
     "va": {
-      "rate": 6.89,
-      "date": "2026-12-08"
+      "rate": 6.816,
+      "date": "2026-12-09"
     }
   },
   "monthly": [

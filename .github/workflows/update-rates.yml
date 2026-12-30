@@ -2,18 +2,26 @@ name: Update rates
 
 on:
   schedule:
-    - cron: '20 13 * * 1-5'
-    - cron: '20 17 * * 1-5'
+    # UTC. Off-peak minutes; FRED posts the prior day's rates around 13:00 UTC, so the second run catches them if the first is on time.
+    - cron: '43 10 * * 1-5'
+    - cron: '43 14 * * 1-5'
   workflow_dispatch:
 
 permissions:
   contents: write
+
+# One update at a time: a second run waits for the first to finish.
+concurrency:
+  group: update-rates
+  cancel-in-progress: false
 
 jobs:
   update:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main # newest version, not the one from when the run was queued
       - uses: actions/setup-node@v4
         with:
           node-version: 20

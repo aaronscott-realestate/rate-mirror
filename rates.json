@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T21:05:23.638Z",
+  "updated": "2027-01-01T18:29:53.918Z",
   "source": "Optimal Blue Mortgage Market Indices, retrieved from FRED, Federal Reserve Bank of St. Louis",
   "today": {
     "conv": {
@@ -16,10 +16,6 @@
     }
   },
   "monthly": [
-    [
-      "2024-12",
-      6.734
-    ],
     [
       "2025-01",
       6.924
@@ -111,6 +107,10 @@
     [
       "2026-11",
       7.178
+    ],
+    [
+      "2026-12",
+      7.196
     ]
   ]
 }
